@@ -1,4 +1,3 @@
-## FAQ
 **What is WebGameHaxr?**  
 A memory-based and automation hacking "engine" specifically optimized for browser games, allowing you to easily make your own scripts with UIs using JavaScript and HTML by exposing the WebGameHaxr C# .NET classes directly to the browser.
 
@@ -15,11 +14,12 @@ Note that there may be alternative methods to do these for the desktop game you 
 
 **Does WebGameHaxr work for multiplayer/online games?**  
 Only if the data you are modifying is stored on the client (not stored on the server).  
-However, there could be a way to indirectly change the value using other exploits, depending on the game & security.
+However, there could be a way to indirectly change the value using other exploits, depending on the game & security.  
+Please keep away from using hacks to ruin other players' experiences.
 
 **What other APIs does WebGameHaxr give me?**  
 From JavaScript, you can fully access Cheat Engine Lua and AutoHotKey.  
-Access as classes: `lua`, `ahk`
+Access as classes: `lua`, `ahk`  
 In the future, I would like to implement the Discord Bot API.  
 
 **Do I need to be a developer to use WebGameHaxr?**  
@@ -37,6 +37,7 @@ Go [here](https://github.com/KamNull/WebGameHaxr/) for the download button.
 
 **How do I install Flash Player for WebGameHaxr?**  
 Install Flash Player PPAPI. (for Chromium and Opera)  
+Go [here](https://get.adobe.com/flashplayer/otherversions/) and select option `PPAPI` for step 2.
 
 **How do I uninstall WebGameHaxr?**  
 Delete the parent folder containing WebGameHaxr and all of its components.  
