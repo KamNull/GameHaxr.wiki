@@ -1,25 +1,25 @@
-Welcome to the WebGameHaxr wiki!
+Welcome to the GameHaxr wiki!
 
 ### Basics
-* [Getting Started](https://github.com/KamNull/WebGameHaxr/wiki/Getting-Started) - **Important**
-* [FAQ](https://github.com/KamNull/WebGameHaxr/wiki/FAQ)
+* [Getting Started](https://github.com/KamNull/GameHaxr/wiki/Getting-Started) - **Important**
+* [FAQ](https://github.com/KamNull/GameHaxr/wiki/FAQ)
 
 ***
 
 ### Features
 
-* Easily create hacks and trainers for browser games using JavaScript* and HTML.
-* Share your hacks and trainers, or request it to be uploaded to the WebGameHaxr store.
+* Easily create hacks and trainers for desktop or browser games using JavaScript* and HTML.
+* Share your hacks and trainers, or request it to be uploaded to the GameHaxr store.
 * Full access to Cheat Engine Memory Lua and AutoHotKey from JavaScript.
 * Use already made or create libraries for specific games, so you can hack more with less code.
 * Extremely easy memory functions.
-* Key and mouse input directly to the browser. Run an automation and continue using your computer.
+* Out of the box Key and mouse input directly to the browser.
 * File IO functions.
 * **and heaps more!**
 
 ***
 
 ### Links
-* [Project Page](https://github.com/KamNull/WebGameHaxr/)
+* [Project Page](https://github.com/KamNull/GameHaxr/)
 * [Cheat Engine Lua](http://wiki.cheatengine.org/index.php?title=Lua)
 * [AutoHotKey](https://autohotkey.com/docs/AutoHotkey.htm)
