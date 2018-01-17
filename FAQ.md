@@ -16,13 +16,12 @@ Please keep away from using hacks to ruin other players' experiences.
 From JavaScript, you can fully access Cheat Engine Lua and AutoHotKey.  
 Access as classes: `lua`, `ahk`  
 For browser game hacking: `browser`  
-In the future, I would like to implement the Discord Bot API.  
 
 **Do I need to be a developer to use GameHaxr?**  
 No. Developers can upload their trainers, scripts, or libraries to the GameHaxr store for users to download.  
 
 **Can GameHaxr scripts or trainers be malicious?**  
-They are safe if you are downloading them from the official GameHaxr stored.  
+They are safe if you are downloading them from the official GameHaxr store.  
 Anything uploaded there is thoroughly checked to be safe.
 
 If you are not downloading it from the GameHaxr store, it could be unsafe.  
@@ -40,14 +39,14 @@ Delete the parent folder containing GameHaxr and all of its components.
 If you also want to uninstall PPAPI Flash Player, you can find a guide online.
 
 **Will GameHaxr be released for other operating systems?**  
-There will be no thoughts of releasing to other operating systems for a long time.  
+There will be no thoughts of releasing to other operating systems for a very long time.  
 If ever one released, it would most likely be for Mac or rooted Android, but will lack a lot of the Windows features.
 
 ***
 
 ## Developer Specific
 **How can I contribute to GameHaxr?**  
-You can write a function/class in C# .NET and ask me to add it into GameHaxr.  
+You can write a function/class in C# .NET to use in JavaScript and ask me to add it into GameHaxr.  
 Otherwise, you can request a new feature you'd like to see.
 
 **Can I compile my trainer into a .exe?**  
