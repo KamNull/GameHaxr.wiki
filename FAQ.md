@@ -2,10 +2,8 @@
 A memory-based and automation hacking "engine", allowing you to easily make your own scripts with UIs using JavaScript and HTML by exposing the GameHaxr C# .NET classes directly to the browser.
 
 **I have an issue, how can I contact you?**  
-A Discord server for GameHaxr will be eventually created, however for now:  
-You can contact me on Discord or email:
-`Kamil#6903` or `kamil@programmer.net`  
-Please note that it should be for GameHaxr questions, like how to do _this_ in GameHaxr.
+[GameHaxr discord server](https://discord.gg/85KdcQK) or via email: `kamil@programmer.net`  
+However, I'll usually respond faster through Discord.
 
 **Does GameHaxr work for multiplayer/online games?**  
 Only if the data you are modifying is stored on the client (not stored on the server).  
