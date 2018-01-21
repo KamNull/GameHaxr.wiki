@@ -1,5 +1,14 @@
-### Lua Server
-First, if using Lua functions, you must open a local Cheat Engine Lua server, with a unique name for the script you're creating to avoid conflicts if you are running multiple hacks/trainers.
+### How It Works
+GameHaxr works by giving it's C# .NET classes to JavaScript, so you can make hacks and GUIs with JavaScript and HTML.    
+
+However, you have full access to things like Cheat Engine Lua, AutoHotKey, browser direct input and more, which is what gives you the power needed to make memory and macro hacks.
+
+You can see all the available classes [here](https://github.com/KamNull/GameHaxr/tree/master/GameHaxr).
+
+***
+
+### Lua Server (Memory hacks)
+If using Lua functions, you must open a local Cheat Engine Lua server, with a unique name for the script you're creating to avoid conflicts if you are running multiple hacks/trainers.
 
 I will be using the name `GameHaxr_Script` while I'm developing the script. You can always change it using `engine.serverName`.
 
@@ -21,9 +30,9 @@ GameHaxr automatically runs `init` when it loads the script.
 ```javascript
 function init() {
     // Always set the server name first
-    engine.serverName = 'WebGameHaxr_Script';
+    engine.serverName = 'GameHaxr_Script';
 
-    // Initialize everything
+    // Initialize everything you need
     // ...
 
     // Check if the Lua server is running with a simple check
