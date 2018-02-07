@@ -13,6 +13,7 @@ Please keep away from using hacks to ruin other players' experiences.
 **What other APIs does GameHaxr give me?**  
 From JavaScript, you can fully access Cheat Engine Lua and AutoHotKey.  
 Access as classes: `lua`, `ahk`  
+Easy file access: `engineIO`  
 For browser game hacking: `browser`  
 
 **Do I need to be a developer to use GameHaxr?**  
@@ -36,6 +37,11 @@ Go [here](https://get.adobe.com/flashplayer/otherversions/) and select option `P
 Delete the parent folder containing GameHaxr and all of its components.  
 If you also want to uninstall PPAPI Flash Player, you can find a guide online.
 
+**Where is GameHaxr's browser cache?**  
+The browser cache is stored in a folder "BrowserCache", which is inside the folder of GameHaxr's `.exe` file.  
+
+The Flash Player cache is stored in the folder "Pepper data" (inside of `BrowserCache`).  
+
 **Will GameHaxr be released for other operating systems?**  
 There will be no thoughts of releasing to other operating systems for a very long time.  
 If ever one released, it would most likely be for Mac or rooted Android, but will lack a lot of the Windows features.
@@ -47,9 +53,13 @@ If ever one released, it would most likely be for Mac or rooted Android, but wil
 You can write a function/class in C# .NET to use in JavaScript and ask me to add it into GameHaxr.  
 Otherwise, you can request a new feature you'd like to see.
 
+**Where can I see all the available classes and functions?**  
+**Please note that in JavaScript, you use class and function names as camel-case (`camelCase`).**  
+You can [visit GameHaxr's public class files here](https://github.com/KamNull/GameHaxr/tree/master/GameHaxr), which contains all the classes and functions + parameters that you can use in your hacks (in JavaScript).
+
 **Can I compile my trainer into a .exe?**  
 Yes, you will need to ask me. It's free and quick.  
-However, I am currently not taking requests until further in development.
+However, I am currently not taking requests until a lot further in development.
 
 **What are libraries?**  
 They are usually a class that add a lot of game-specific functions into your script, so you can hack more with less code in that game.  
