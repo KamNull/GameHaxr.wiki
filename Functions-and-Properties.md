@@ -1,3 +1,4 @@
+
 ### Table of Contents
 *  [Memory Manipulation](#memory-manipulation)
 	*  [`lua` (Cheat Engine Lua)](#lua-cheat-engine-lua)
@@ -22,11 +23,12 @@ The easiest and most powerful way to manipulate memory is Cheat Engine Lua. It h
 
 Name | Description | Example
 ---- | ----------- | -------
-`lua.execute(string luaCode)`|This function allows you to execute raw Cheat Engine Lua code, which gives you access to everything.|`lua.execute('print('Hello world')`
+`lua.execute(string luaCode)`|This function allows you to execute raw Cheat Engine Lua code, which gives you access to everything.|`lua.execute('print("Hello world")')`
 `lua.getVar(string varName)`|Gets the Lua variable name or return result specified from the `engine.serverName` environment.|`lua.getVar('someVar')`
 `lua.setVar(string varName, string varValue)`|Sets the Lua variable name specified from the `engine.serverName` environment.|`lua.setVar('someVar', 'some value')`
+`lua.bool(string luaConditions)`|Returns a boolean based on the conditions.|`lua.bool('2 > 1')`
 `lua.runFunc(string funcName, object[] funcParams = null)`|Runs the function from the `engine.serverName` environment with the parameters specified.|`lua.runFunc('someFunc', ['param1', 'param2'])`
-
+`lua.scanAob(string luaVarAOB, string aob)`|Uses the `AOBScan` function and stores the first result in `luaVarAOB` and returns the amount of results.|`lua.scanAob('testAob', '01 02 03 ?? 05')`
 ***
 
 ### Input Simulation (Macros)
@@ -115,3 +117,15 @@ Name | Description | Example
 `engine.strToByte(string str)`|Converts a string into bytes.|`engine.strToByte('text')`
 `engine.strToHex(string str)`|Converts a string into hex.|`engine.strToHex('text')`
 `engine.strNewLine`|If `\n` character is not working use this.|`engine.strNewLine`
+
+***
+### Custom C# Code
+This feature is experimental and may produce unexpected results.
+
+#### `csharp`
+Name | Description | Example
+---- | ----------- | -------
+`codeObjList`|Array of unique IDs from compiled code using `csharp.compile(...)` to identify what code you're referring to.|`codeObjList`
+`csharp.compile(string nameSpace, string code, object[] dlls = null)`|Compiles C# code from source code using `CompileAssemblyFromSource`.|`csharp.compile('Test.TestClass', engine.fileReadText('code.cs'), ['system.windows.forms.dll'])`
+`csharp.invokeMethod(string codeKey, string method, object[] methodParams = null)`|Invokes a method from `csharp.compile(...)` using the unique ID it returned.|`csharp.invokeMethod('f70e9ddde', 'SomeMethod', ['param1', 'param2'])`
+
