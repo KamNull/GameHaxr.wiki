@@ -1,8 +1,10 @@
 Welcome to the GameHaxr wiki!
 
 ### Basics
-* [Getting Started](https://github.com/KamNull/GameHaxr/wiki/Getting-Started) - **Important**
-* [FAQ](https://github.com/KamNull/GameHaxr/wiki/FAQ)
+* [Developer Guide](/wiki/Developer-Guide) - **Important**
+* [Functions and Properties](/wiki/Functions-and-Properties) - **Important**
+* [FAQ](/wiki/FAQ)
+* [Getting Started](/wiki/Getting-Started)
 
 ***
 
@@ -20,6 +22,6 @@ Welcome to the GameHaxr wiki!
 ***
 
 ### Links
-* [Project Page](https://github.com/KamNull/GameHaxr/)
+* [Official Website](http://gamehaxr.rf.gd)
 * [Cheat Engine Lua](http://wiki.cheatengine.org/index.php?title=Lua)
 * [AutoHotKey](https://autohotkey.com/docs/AutoHotkey.htm)
