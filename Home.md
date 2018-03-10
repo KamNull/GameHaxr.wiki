@@ -1,10 +1,10 @@
 Welcome to the GameHaxr wiki!
 
 ### Basics
-* [Developer Guide](/wiki/Developer-Guide) - **Important**
-* [Functions and Properties](/wiki/Functions-and-Properties) - **Important**
-* [FAQ](/wiki/FAQ)
-* [Getting Started](/wiki/Getting-Started)
+* [Developer Guide](KamNull/GameHaxr/wiki/Developer-Guide) - **Important**
+* [Functions and Properties](KamNull/GameHaxr/wiki/Functions-and-Properties) - **Important**
+* [FAQ](KamNull/GameHaxr/wiki/FAQ)
+* [Getting Started](/KamNull/GameHaxr/wiki/Getting-Started)
 
 ***
 
