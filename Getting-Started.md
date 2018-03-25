@@ -1,51 +1,48 @@
-### How It Works
-GameHaxr works by giving it's C# .NET classes to JavaScript, so you can make hacks and GUIs with JavaScript and HTML.    
+Simple guide to help you get started.
 
-However, you have full access to things like Cheat Engine Lua, AutoHotKey, browser direct input and more, which is what gives you the power needed to make memory and macro hacks.
-
-You can see all the available classes [here](https://github.com/KamNull/GameHaxr/tree/master/GameHaxr).
-
-***
-
-### Lua Server (Memory hacks)
-If using Lua functions, you must open a local Cheat Engine Lua server, with a unique name for the script you're creating to avoid conflicts if you are running multiple hacks/trainers.
-
-I will be using the name `GameHaxr_Script` while I'm developing the script. You can always change it using `engine.serverName`.
-
-To open a Lua server, open Cheat Engine and press `CTRL + M` and `CTRL + L`, and then type `openLuaServer("NameHere")` and press execute. It will stay open until you close that instance of Cheat Engine.
+### Table of Contents
+* [Common things you'll be using](#common-things-youll-be-using)
+* [Creating a new project](#creating-a-new-project-trainer)
+* [Editing your project](#editing-your-project-trainer)
 
 ***
 
-### Ways To Develop Scripts
-You can develop scripts using any JavaScript code editor.  
-Or, even using the Developer Console, which shows you all the functions and properties GameHaxr has, and narrows them down as you type.
-
-After you've written some code, you want to test it. The best way is to paste it into the Developer Console and press enter, or even for a line of code, which will have it execute immediately. You can hold `shift` to write multiple lines in the console.
+#### Common things you'll be using:
+* **JavaScript** is used as the base language.
+* **HTML** is used to make interfaces for your hacks (trainers).
+* [**Cheat Engine Lua**](https://github.com/KamNull/GameHaxr/wiki/Functions-and-Properties#lua-cheat-engine-lua) (`lua`) is used for things like memory hacking/scanning, speed hacks.
+* [**AutoHotKey**](https://github.com/KamNull/GameHaxr/wiki/Functions-and-Properties#ahk-autohotkey) (`ahk`) is used for things like advanced macros, pixel scanning, image recognition.
+* [See all the classes in Functions and Properties](https://github.com/KamNull/GameHaxr/wiki/Functions-and-Properties).
 
 ***
 
-### `init` Function
-The `init` function is used for initializing everything before doing the main things. Most importantly, the `engine.serverName`.  
-GameHaxr automatically runs `init` when it loads the script.
-```javascript
-function init() {
-    // Always set the server name first
-    engine.serverName = 'GameHaxr_Script';
+#### Creating a new project (trainer):
 
-    // Initialize everything you need
-    // ...
+1. **[Download GameHaxr](https://github.com/KamNull/GameHaxr/wiki)**
 
-    // Check if the Lua server is running with a simple check
-    if(!lua.bool('1 == 1')) {
-        engine.showMsg('It seems the Lua server is not running.');
-        
-        engine.stopScript();
-        return;
-    }
+2. **Create a new project**  
+Open GameHaxr, and from the starting interface, click "Create New Project".
 
-    // Now do the main stuff
-    main();
-}
+3. **Fill out the information and click "Create"**  
+	* **Name**: The name of your project. Don't be too vague.  
+	* **"Help me get started using the following"**: Generates extra code to help you get started with a class.
+	* **When you're done, click the "Create" button**  
+If everything was successful, an Explorer window showing your project files should pop up.
 
-function main() { /* ... */ }
-```
+***
+
+#### Editing your project (trainer):
+**Get a code editor**  
+You can pick any code editor you like. [Visual Studio Code](https://code.visualstudio.com/) is my favorite.  
+It will be very handy if it supports the languages: JavaScript, HTML, Lua, AutoHotKey and C#.
+
+* You can view and edit your trainer files in:  
+`[GameHaxr.exe location] > Hacks > [Your Trainer's Name]`
+
+* The file containing your trainer's script is in `scripts > main.js`
+* The file containing your trainer's interface is in `index.html`
+* The file(s) containing your trainer's styles is in `css > *.css`
+
+***
+
+For more information, read the [Developer Guide](https://github.com/KamNull/GameHaxr/wiki/Developer-Guide) and [Functions and Properties](https://github.com/KamNull/GameHaxr/wiki/Functions-and-Properties).
